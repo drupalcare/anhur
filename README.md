@@ -7,6 +7,8 @@ page. On narrow screens the menu is hidden and a button in the header opens it.
 - Project page: [drupal.org/project/anhur](https://www.drupal.org/project/anhur)
 - Issue queue:
   [drupal.org/project/issues/anhur](https://www.drupal.org/project/issues/anhur)
+- Documentation:
+  [docs.flashwebcenter.com/anhur](https://docs.flashwebcenter.com/anhur)
 
 
 ## Requirements
@@ -116,7 +118,7 @@ and the name in the `.info.yml` file before you enable it.
 ## Helpful links
 
 - [W3CSS Theme project page](https://www.drupal.org/project/d8w3css)
-- [W3CSS Theme documentation](https://www.drupal.org/node/2866181)
-- [Predefined color themes](https://www.w3css.flashwebcenter.com/w3css-predefined-color-themes)
-- [Anhur demo site](https://www.anhur.flashwebcenter.com/)
+- [W3CSS Theme documentation](https://docs.flashwebcenter.com/w3css-theme)
+- [Predefined color themes](https://w3css.flashwebcenter.com/w3css-theme/color-themes)
+- [Anhur demo site](https://anhur.flashwebcenter.com/)
 - [Anhur issue queue](https://www.drupal.org/project/issues/anhur)

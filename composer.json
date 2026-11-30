@@ -13,7 +13,8 @@
     "homepage": "https://drupal.org/project/anhur",
     "support": {
         "issues": "https://drupal.org/project/issues/anhur",
-        "source": "https://git.drupalcode.org/project/anhur"
+        "source": "https://git.drupalcode.org/project/anhur",
+        "docs": "https://docs.flashwebcenter.com/anhur"
     },
     "require": {
         "drupal/d8w3css": "^3.0"
