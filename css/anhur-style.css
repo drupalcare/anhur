@@ -67,7 +67,7 @@
     }
 
     /* The column scrolls when its blocks are taller than the window; a thin bar in the column's own text color
-       (translucent) instead of the browser's grey one. */
+       (translucent) instead of the browser's gray one. */
     .anhur-layout #w3css-main-nav-vertical {
       scrollbar-width: thin;
       scrollbar-color: color-mix(in sRGB, currentColor 40%, transparent) transparent;
@@ -205,8 +205,8 @@
     box-shadow: var(--anhur-shadow);
   }
 
-  /* Header controls (menu opener, search opener): a short colour and opacity change on hover and focus, none for
-     reduced motion. Only colour and opacity move; the box never changes size. */
+  /* Header controls (menu opener, search opener): a short color and opacity change on hover and focus, none for
+     reduced motion. Only color and opacity move; the box never changes size. */
   .anhur-layout :is(.w3css-main-nav__open, .open-search) {
     transition:
       color 0.2s ease,
@@ -265,8 +265,7 @@
   }
 
   /* search-slide:start
-   * Shared by amun, amunet and anhur; keep the three identical
-   * (planning/scripts/check-search-slide-drift.py in the lane root).
+   * Shared by amun, amunet and anhur; keep the three identical.
    * js/anhur-script.js sets anhur-is-open and inert on the panel.
    */
   /* stylelint-disable-next-line order/order -- this nested rule stays after the @media block; moving it changes which rule wins */
@@ -358,7 +357,7 @@
   }
 
   /* W3.CSS .w3-button:hover turns the text black, and the icons draw in the
-     text colour, so on a dark header they vanish. Keep the header's colour
+     text color, so on a dark header they vanish. Keep the header's color
      and show the hover as a light tint instead. */
   .w3css-header__inner > :is(.w3css-main-nav__open, .open-search):hover {
     color: inherit;
@@ -367,7 +366,7 @@
 
   /* Polish: the form is one centred row (input, search button, close) no wider
      than a reading line, a tall input with a visible border, and a filled
-     search button in the panel's own text colour. */
+     search button in the panel's own text color. */
   .search-slide-wrapper .search-slide-inner {
     max-inline-size: 64rem;
     margin: 0 auto;
