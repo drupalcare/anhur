@@ -3,7 +3,7 @@ package: W3CSS
 type: theme
 base theme: drupal8_w3css_theme
 core_version_requirement: ^11.3 || ^12
-description: 'Provides a W3CSS Theme sub-theme with a fixed menu column on wide screens and a side-panel menu on phones.'
+description: 'Provides a W3CSS Theme sub-theme with a fixed menu column on wide screens and a side-panel menu on phones. <a href="https://docs.flashwebcenter.com/anhur">Documentation</a>, <a href="https://anhur.flashwebcenter.com">Live demo</a>'
 libraries:
   - anhur/anhur-theme-global
 

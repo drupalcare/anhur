@@ -9,6 +9,7 @@ page. On narrow screens the menu is hidden and a button in the header opens it.
   [drupal.org/project/issues/anhur](https://www.drupal.org/project/issues/anhur)
 - Documentation:
   [docs.flashwebcenter.com/anhur](https://docs.flashwebcenter.com/anhur)
+- Live demo: [anhur.flashwebcenter.com](https://anhur.flashwebcenter.com)
 
 
 ## Requirements
