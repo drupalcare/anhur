@@ -1,6 +1,6 @@
 # Anhur changelog
 
-## Unreleased
+## 3.0.1 - 2027-01-01
 
 ### Fixed
 
