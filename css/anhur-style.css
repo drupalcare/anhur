@@ -259,7 +259,7 @@
   @media (max-width: 61.99875rem) {
     .w3css-page-wrapper > header {
       position: sticky;
-      inset-block-start: 0;
+      inset-block-start: var(--w3css-offset-top, 0);
       inline-size: 100%;
     }
   }

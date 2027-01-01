@@ -1,5 +1,11 @@
 # Anhur changelog
 
+## Unreleased
+
+### Fixed
+
+- The sticky header now sticks below the admin bar for logged-in users on screens narrower than 992 pixels. Before, it stuck at the top of the window and the bar covered its menu and search buttons. This needs W3CSS Theme 3.0.1 or later; with 3.0.0 the header stays where it was.
+
 ## 3.0.0 - 2026-12-10
 
 Changes since 2.0.13.

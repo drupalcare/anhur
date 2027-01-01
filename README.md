@@ -27,7 +27,8 @@ page. On narrow screens the menu is hidden and a button in the header opens it.
 1. Go to Appearance (`/admin/appearance`) and scroll to "Anhur".
 1. Click "Install and set as default".
 
-With Drush: `drush theme:enable drupal8_w3css_theme anhur`, then
+With Drush 13 (without it, use the Appearance steps above):
+`drush theme:enable drupal8_w3css_theme anhur`, then
 `drush config:set system.theme default anhur -y`, then `drush cr`.
 
 Installing the theme also adds its default block placements (main menu, account
